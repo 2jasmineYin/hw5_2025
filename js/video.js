@@ -10,12 +10,11 @@ window.addEventListener("load", function() {
 	video.autoplay = false;
 	video.loop = false;
 	
-	// Initialize volume to match slider value
+	// Initialize volume to match slider value (100%)
 	var slider = document.querySelector("#slider");
 	video.volume = slider.value / 100;
 	
-	// Initialize volume display
-	updateVolumeDisplay();
+	// Volume display should be blank before play - only update when play is clicked
 	
 	// Play button event listener
 	document.querySelector("#play").addEventListener("click", function() {
