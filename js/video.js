@@ -10,6 +10,10 @@ window.addEventListener("load", function() {
 	video.autoplay = false;
 	video.loop = false;
 	
+	// Initialize volume to match slider value
+	var slider = document.querySelector("#slider");
+	video.volume = slider.value / 100;
+	
 	// Initialize volume display
 	updateVolumeDisplay();
 	
